@@ -1,0 +1,12 @@
+Doctor: Good morning, Mrs. Lakshmi Narayanan. How have you been since the last visit?
+Patient: Mostly fine, doctor. Sometimes I get a headache in the morning and I feel dizzy when I stand up quickly.
+Doctor: Any chest pain or breathlessness?
+Patient: No chest pain. No breathlessness.
+Doctor: Your BP today is 152/96, pulse 84, weight 81 kg. It is still high.
+Patient: I am allergic to sulfa drugs, I told the last doctor also.
+Doctor: Noted. You have hypertension and it is not controlled yet. Start Tab Amlodipine 5 mg, once daily in the morning, long term. Do not stop it on your own.
+Doctor: Continue Atorvastatin 10 mg at night.
+Doctor: Reduce salt, avoid pickles and papad, and walk for 30 minutes every day. Check your BP at home and note it down.
+Doctor: Let us do a lipid profile and kidney function test.
+Doctor: If you get a severe headache, blurred vision, chest pain, or weakness on one side of the body, go to the emergency immediately.
+Doctor: Review after 2 weeks with your BP readings. Patient ID MRN-2024-0457, clinic phone 0484 2345678.

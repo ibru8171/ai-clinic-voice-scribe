@@ -1,0 +1,13 @@
+Doctor: Namaste, aaiye baithiye. Kya takleef hai?
+Patient: Doctor sahab, mera naam Ramesh Kumar hai. 3 din se bukhar hai aur badan dard bhi hai.
+Doctor: Khansi ya saans lene mein dikkat?
+Patient: Khansi nahi hai. Thoda sir dard hai, aur kal raat ek baar ulti hui.
+Attendant: Raat ko bukhar 102 tak gaya tha. My number is 98470 12345 if you need to call.
+Doctor: Temperature abhi 101.2 F hai. Pulse 96, BP 118/76, SpO2 98 percent.
+Doctor: Looks like a viral fever. Dengue season chal raha hai, so we will do a CBC and dengue NS1 test to rule it out.
+Doctor: Tab Paracetamol 650 mg, 1-1-1 khane ke baad, 3 din tak.
+Doctor: ORS ka ek packet ek litre paani mein ghol kar din bhar piyo.
+Doctor: Zyada paani piyo aur aaram karo. Ibuprofen ya koi painkiller khud se mat lena.
+Doctor: Agar masoodon se khoon aaye, pet mein tez dard ho, baar baar ulti ho ya saans phoole, to turant hospital aana.
+Doctor: Reports ke saath 3 din baad dikhana.
+Patient: Theek hai doctor, dhanyavaad.

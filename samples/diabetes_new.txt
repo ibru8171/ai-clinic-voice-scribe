@@ -1,0 +1,11 @@
+Doctor: Hello Mr. Carlos Mendoza, I have your reports here. Your HbA1c is 8.2 and fasting sugar is 168.
+Patient: My mother had diabetes too. I have been very thirsty and I am urinating frequently for the last 2 months. I also feel tired.
+Doctor: Do you smoke?
+Patient: Yes, about 5 cigarettes a day. My email is carlos.mendoza@example.com for the reports.
+Doctor: Your blood pressure is 128/82 and weight is 92 kg. Temperature normal.
+Doctor: This is type 2 diabetes. We will start Metformin 500 mg, one tablet twice a day after meals, for 3 months.
+Doctor: Metformin can upset the stomach at first. If you feel nauseous, take it in the middle of the meal.
+Doctor: Avoid sweets, sugary drinks and fruit juices. Walk for 30 minutes after dinner. Check your sugar at home with a glucometer twice a week.
+Doctor: Please stop smoking, it adds to the risk of heart disease with diabetes.
+Doctor: If you feel shaky, sweaty or confused, eat something sweet and call us. If you have vomiting with very high sugar or feel very drowsy, go to the hospital.
+Doctor: Come back in 1 month with a fasting sugar report.
